@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Temporary upload and audio files
+tmp_upload.*
+*.tmp
+*.mp3
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

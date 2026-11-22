@@ -41,7 +41,7 @@ with tab1:
         if not cap.isOpened():
             st.error("Cannot access the webcam. Check permissions.")
         else:
-            frame_placeholder = st.image([], channels="BGR", use_column_width=True)
+            frame_placeholder = st.image([], channels="BGR", use_container_width=True)
             results_placeholder = st.empty()
 
             while st.session_state.run_webcam and cap.isOpened():
@@ -52,7 +52,7 @@ with tab1:
                     break
 
                 small_frame = cv2.resize(frame, (320, 240))
-                frame_placeholder.image(small_frame, channels="BGR", use_column_width=True)
+                frame_placeholder.image(small_frame, channels="BGR", use_container_width=True)
 
                 current_time = time.time()
                 if current_time - st.session_state.last_prediction_time > PREDICTION_INTERVAL:
